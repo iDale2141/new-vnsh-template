@@ -101,7 +101,7 @@ const Content: React.FC = () => {
           </div>
           <div className="w-full md:w-[85%] mx-auto max-w-[1120px] py-5 px-0">
             <Image
-              src="/contentimages/BlockImage1Desktop.webp"
+              src="/contentimages/VNSH-LaserStrike-45acp.webp"
               alt="Laser Strike System"
               className="w-full h-auto"
               width={1120}

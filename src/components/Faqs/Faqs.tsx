@@ -66,7 +66,7 @@ const faqData: FaqData[] = [
   {
     question: 'Q: What Guns Work With This System?',
     answer:
-      'A: Right now, the Laser Strike is available in the following calibers: 9mm, .45mm, .40 S&W, and .380 ACP. If you don’t see your caliber, just know we plan on adding more very soon!',
+      'A: Right now, the Laser Strike is available in the following calibers: 9mm, .45 ACP, .40 S&W, and .380 ACP. If you don’t see your caliber, just know we plan on adding more very soon!',
   },
   {
     question: 'Q: Does Lack of Recoil Make This Less Effective Than Live Rounds?',
